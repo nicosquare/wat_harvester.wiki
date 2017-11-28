@@ -50,3 +50,17 @@ Finally, in the cloud, a LAMP server will allow us to have a user interface in o
 </p>
 
 ***
+
+## Limitations
+
+* Bluetooth technology does not suit all the needs of the system. The principal constraints are related to the reach of the communication.
+* Using Bluetooth brings a problem of noise due to the mix of low-frequency signals with high-frequency.
+* Bluetooth connections are limited, having in mind that many harvesters will connect to the central unit
+* The central unit must be another device, not a laptop/pc, another hardware implementation must be implemented.
+* A LAMP server is not flexible enough to manage a data traffic as the proposed, a server migration to a NoSQL based architecture will suit better the needs.
+
+## Aiming to the future:
+
+* Bluetooth communication will be changed to a LoRa (Low Range) protocol based communication, allowing us to create a better network of harvesters.
+* The central unit will be an independent hardware element.
+* An integration of hardware with IBM services will be fully implemented (Machine learning, Blockchain, CloudantNoSQL).
