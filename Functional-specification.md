@@ -16,7 +16,9 @@ The implementation of those functions is defined by the technology constraints r
 
 This energy sensor is the core element of the system. It allows us to get all the features of energy consumption in a non-invasive way. It could be installed as a common electric outlet without needing to break electric connections in the house.
 
-*** wat_harvester_outlet
+<p align="center">
+<img src="https://raw.githubusercontent.com/nicosquare/wat_harvester/master/img/wat_harvester_outlet.png">
+</p>
 
 A net of harvesters will perform the entire process of getting information of the house energy consumption in order to make profiles. The output of this process is data of Active, Reactive and Apparent Energy, Sampled Waveform, Current and Voltage RMS vs. Time each minute.
 
@@ -25,20 +27,26 @@ A net of harvesters will perform the entire process of getting information of th
 
 Each minute, the **WAT Harvester** sends the measured data via a Bluetooth module as a continuous process to a central unit. It is the local communication interface for the device.
 
-*** wat_harvester_send
+<p align="center">
+<img src="https://raw.githubusercontent.com/nicosquare/wat_harvester/master/img/wat_bluetooth_send.png">
+</p>
 
 ## 3. Receive and store measures
 ### Main element: Local Bluetooth adapter in laptop/pc
 
 A central unit, that will be represented for this prototype by a computer with its Bluetooth adapter, will process data from all the harvesters and store it in the cloud.
 
-*** wat_harvester_receive
+<p align="center">
+<img src="https://raw.githubusercontent.com/nicosquare/wat_harvester/master/img/wat_bluetooth_receiev.png">
+</p>
 
 ## 4. Receive and store measures
 ### Main element: Local LAMP stack
 
 Finally, in the cloud, a LAMP server will allow us to have a user interface in order to communicate in real time the measures of the house, predictions on consumption, the history of consumption and the current savings.
 
-*** wat_harvester_lamp
+<p align="center">
+<img src="https://raw.githubusercontent.com/nicosquare/wat_harvester/master/img/wat_lamp.png">
+</p>
 
 ***
