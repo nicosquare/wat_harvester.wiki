@@ -12,5 +12,7 @@ In this section, a more functional approach will be presented. Based on the task
 
 ## Flowchart of WAT Harvester device
 
-*** Flowchart
+<p align="center">
+<img src="https://raw.githubusercontent.com/nicosquare/wat_harvester/master/img/wat_flow_chart.png" width="300">
+</p>
 
