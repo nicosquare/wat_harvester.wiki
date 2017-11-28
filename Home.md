@@ -20,9 +20,9 @@ The surplus of energy produced on peak hours by the house is going to flow to th
 
 Both the householder and the energy company are going to have access to a dashboard where they can find relevant and complete information like detailed consume, transactions, recommendations, statistics and more. The whole architecture of services is deployed on Docker containers to complete the trinity of technologies (excluding other features of Bluemix also implemented) this will allow us to deploy our solution easily and fast, also to control the workload of each service.
 
-<p align="center">
-[![wat_promo_video](https://img.youtube.com/vi/PyG84DzKZbA/0.jpg)](https://www.youtube.com/watch?v=PyG84DzKZbA)
-</p>
+[![WAT Promo Video](https://img.youtube.com/vi/PyG84DzKZbA/0.jpg)](https://youtu.be/PyG84DzKZbA "WAT Promo Video")
+
+[See Demo here](http://wat-disproportional-nasute.mybluemix.net/)
 
 ***
 ## WAT Harvester
