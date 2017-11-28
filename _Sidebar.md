@@ -1,1 +1,1 @@
-Test
+Above, the different aspects of WAT Harvester are detailed, from a global approach to technical information.
