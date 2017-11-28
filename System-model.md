@@ -1,6 +1,6 @@
 # System model
 
-In this section, a more functional approach will be presented. Based on the tasks described in the previous section, an information flow is proposed for the **WAT Harvester** implementation. It will serve to model the entire system in terms of hardware and software processes. 
+In this section, a more functional approach will be presented. Based on the tasks described in the previous section, an information flow is proposed for the **WAT Harvester** implementation. It will serve to model the entire system in terms of software processes. 
 
 ## Main tasks of WAT Harvester device
 
