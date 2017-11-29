@@ -33,11 +33,12 @@ The design, as mentioned before, is based on [NiKiZe](https://github.com/NiKiZe/
 <img src="https://raw.githubusercontent.com/nicosquare/wat_harvester/master/img/Rogowski reponse.jpg">
 </p>
 
+The shunt has a gain approximately of 100 [mV/A], then it is necessary use a resistor's power for avoid a problem with the power in the PCB. With all this considerations it is possible measure the system's power.
+
 <p align="center">
 <img src="https://raw.githubusercontent.com/nicosquare/wat_harvester/master/img/Shunt.jpg">
 </p>
 
-The shunt has a gain approximately of 100 [mV/A], then it is necessary use a resistor's power for avoid a problem with the power in the PCB. With all this considerations it is possible measure the system's power.
 
 Otherwise for measuring the voltage of the system it will be use a resistive divider. This divider allows to power the system with a nominal voltage of 120 [V]. The complete PCB circuit is showed in the follow figure:
 
@@ -48,6 +49,8 @@ Otherwise for measuring the voltage of the system it will be use a resistive div
 The nucleus of the PCB is the ADE7753 energy sensor. This chip give multiple dates about the energy. These dates have to be configurated with the code.
 
 ## Functional block diagram
+
+Functional block diagram illustrates how the peripheries of the system are linked.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/nicosquare/wat_harvester/master/img/Block diagram.png">
