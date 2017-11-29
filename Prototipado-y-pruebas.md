@@ -24,3 +24,8 @@ Otherwise, as an effect of the change for measuring current, we had to put other
 
 ## BlueTooth
 
+We succeed in send messages from the BT module to a mobile phone using an Android application. 
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/nicosquare/wat_harvester/master/img/BT working.jpg">
+</p>
