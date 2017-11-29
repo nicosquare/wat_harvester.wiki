@@ -5,3 +5,15 @@ The state machine indicates how the system works. The image below illustrates th
 <p align="center">
 <img src="https://raw.githubusercontent.com/nicosquare/wat_harvester/master/img/State machine.png">
 </p>
+
+### Prototype
+
+First we built the PCB model like showed below. For testing it we used a 60 [W] bulb, a variac for varying the voltage, and an oscilloscope for reading the exit signal. However, we had a problem with the voltage regulator of the circuit. The Vcc tension that power the sensor were just of approximately 1.5 [Vdc]. Otherwise, as an effect of the change for measuring current, we had to put other resistances for avoid problems of dissipated power. The experimentation is like we show in the second figure below. In effect, there is a problem with Vcc that has to be resolved.   
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/nicosquare/wat_harvester/master/img/final PCB.jpg">
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/nicosquare/wat_harvester/master/img/Failed test.jpg">
+</p>
