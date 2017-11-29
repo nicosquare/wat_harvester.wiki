@@ -30,7 +30,7 @@ The design, as mentioned before, is based on [NiKiZe](https://github.com/NiKiZe/
 </p>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/nicosquare/wat_harvester/master/img/Rogowski coil reponse.jpg">
+<img src="https://raw.githubusercontent.com/nicosquare/wat_harvester/master/img/Rogowski reponse.jpg">
 </p>
 
 <p align="center">
