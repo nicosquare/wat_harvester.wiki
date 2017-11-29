@@ -25,15 +25,25 @@ In the datasheet, a basic use for energy measuring is specified and it was the b
 
 The design, as mentioned before, is based on [NiKiZe](https://github.com/NiKiZe/EMT707CTL) reverse engineering project but with particular modifications by our own. First we thought in the implementation of a differential current sensor that avoids to cut the wires of the system. We built a Rogowski coil and we succeed in measure the current in a system. However, the signal obtained capture a great quantity of noise. For that reason we decided to use another device for the current measurement. Finally we used a shunt whose response is cleaner in comparison with the Rogowski coil.
 
-**Rogowski coil image**
-**Rogowski coil response image**
-**Shunt image**
+<p align="center">
+<img src="https://raw.githubusercontent.com/nicosquare/wat_harvester/master/img/Rogowski coil.jpg">
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/nicosquare/wat_harvester/master/img/Rogowski coil reponse.jpg">
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/nicosquare/wat_harvester/master/img/Shunt.jpg">
+</p>
 
 The shunt has a gain approximately of 100 [mV/A], then it is necessary use a resistor's power for avoid a problem with the power in the PCB. With all this considerations it is possible measure the system's power.
 
 Otherwise for measuring the voltage of the system it will be use a resistive divider. This divider allows to power the system with a nominal voltage of 120 [V]. The complete PCB circuit is showed in the follow figure:
 
-**PCB image**   
+<p align="center">
+<img src="https://raw.githubusercontent.com/nicosquare/wat_harvester/master/img/PCB.png">
+</p>   
 
 The nucleus of the PCB is the ADE7753 energy sensor. This chip give multiple dates about the energy. These dates have to be configurated with the code.
 
